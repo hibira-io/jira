@@ -19,7 +19,7 @@
   },
   "devDependencies": {
     "@forge/manifest": "13.8.0",
-    "ajv": "8.17.1",
+    "ajv": "8.20.0",
     "js-yaml": "4.3.2"
   },
   "engines": {
